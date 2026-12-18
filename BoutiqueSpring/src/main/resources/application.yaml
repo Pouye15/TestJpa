@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: BoutiqueSpring
+  datasource:
+    username: root
+    password:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+  profiles:
+    active: dev

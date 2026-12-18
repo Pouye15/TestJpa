@@ -1,0 +1,37 @@
+<persistence
+        xmlns="https://jakarta.ee/xml/ns/persistence"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+        https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
+        version="3.2">
+    <persistence-unit name="BoutiquePU" transaction-type="RESOURCE_LOCAL">
+        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+        <class>sn.edu.ept.entites.Country</class>
+        <class>sn.edu.ept.entites.City</class>
+        <class>sn.edu.ept.entites.Address</class>
+        <class>sn.edu.ept.entites.Customer</class>
+        <class>sn.edu.ept.entites.Store</class>
+        <class>sn.edu.ept.entites.Staff</class>
+        <class>sn.edu.ept.entites.Category</class>
+        <class>sn.edu.ept.entites.Language</class>
+        <class>sn.edu.ept.entites.Actor</class>
+        <class>sn.edu.ept.entites.Film</class>
+        <class>sn.edu.ept.entites.FilmText</class>
+        <class>sn.edu.ept.entites.Inventory</class>
+        <class>sn.edu.ept.entites.Rental</class>
+        <class>sn.edu.ept.entites.Payment</class>
+        <properties>
+            <property name="jakarta.persistence.jdbc.driver"
+                      value="com.mysql.cj.jdbc.Driver"/>
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:mysql://localhost:3306/stock?yearIsDateType=false"/>
+            <property name="jakarta.persistence.jdbc.user"
+                      value="root"/>
+            <property name="jakarta.persistence.jdbc.password"
+                      value=""/>
+            <property name="jakarta.persistence.schema-generation.database.action"
+                      value="none"/>
+            <property name="eclipselink.logging.level" value="INFO"/>
+        </properties>
+    </persistence-unit>
+</persistence>
