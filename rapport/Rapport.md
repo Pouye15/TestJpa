@@ -194,4 +194,8 @@ Les tables `film_acteurs` et `film_categories` sont les tables de jointure des d
 
 ### II-4. Schéma de la base
 
-*À insérer : image du schéma exporté depuis MySQL Workbench (menu Database, Reverse Engineer, schéma `boutiques_dev`, puis File, Export, Export as PNG).*
+La version de MySQL Workbench installée (26.x) n'a pas de fonction de modélisation (pas de Reverse Engineer). Le schéma a donc été affiché et exporté avec un autre outil, DBeaver Community, comme le sujet le permet : connexion à la base `boutiques_dev`, puis diagramme ER des 12 tables, exporté en PNG.
+
+![Schéma de la base boutiques_dev](schema.png)
+
+Le diagramme montre les clés étrangères : `client`, `employe` et `exemplaire` pointent vers `boutique` ; `location` pointe vers `client`, `employe` et `exemplaire` ; `paiement` pointe vers `location` ; `film` pointe deux fois vers `langue`. Les tables `film_acteurs` et `film_categories` relient `film` à `acteur` et à `categorie`.
